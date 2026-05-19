@@ -1,0 +1,158 @@
+---
+
+---
+
+<html lang="ko">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<meta
+			name="description"
+			content="Astro로 만든 개인 홈페이지 첫 버전입니다."
+		/>
+		<title>Baepo | Home</title>
+	</head>
+	<body>
+		<main class="site-shell">
+			<section class="hero" aria-labelledby="page-title">
+				<p class="eyebrow">Personal Website</p>
+				<h1 id="page-title">안녕하세요. Baepo의 개인 홈페이지입니다.</h1>
+				<p class="intro">
+					이곳은 앞으로 저를 소개하고, 만든 프로젝트와 기록을 차근차근
+					모아둘 공간입니다. 오늘은 GitHub Pages 배포를 목표로 Home
+					페이지부터 작게 시작합니다.
+				</p>
+			</section>
+
+			<section class="next-sections" aria-label="앞으로 추가할 페이지">
+				<article>
+					<p class="section-label">About</p>
+					<h2>소개</h2>
+					<p>관심사, 배경, 공부하고 있는 내용을 정리할 예정입니다.</p>
+				</article>
+				<article>
+					<p class="section-label">Projects</p>
+					<h2>프로젝트</h2>
+					<p>직접 만든 작업과 실험을 한 곳에 모아 보여줄 예정입니다.</p>
+				</article>
+				<article>
+					<p class="section-label">Posts</p>
+					<h2>글</h2>
+					<p>배운 내용과 작업 과정을 짧은 글로 남길 예정입니다.</p>
+				</article>
+			</section>
+		</main>
+	</body>
+</html>
+
+<style>
+	:root {
+		color: #1f2933;
+		background: #f7f5ef;
+		font-family:
+			Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+			"Segoe UI", sans-serif;
+	}
+
+	* {
+		box-sizing: border-box;
+	}
+
+	body {
+		margin: 0;
+		min-height: 100vh;
+		background:
+			linear-gradient(135deg, rgba(46, 125, 132, 0.14), transparent 42%),
+			linear-gradient(315deg, rgba(176, 94, 74, 0.14), transparent 38%),
+			#f7f5ef;
+	}
+
+	.site-shell {
+		width: min(1080px, calc(100% - 40px));
+		margin: 0 auto;
+		padding: 72px 0 56px;
+	}
+
+	.hero {
+		max-width: 760px;
+		padding: 56px 0 48px;
+	}
+
+	.eyebrow,
+	.section-label {
+		margin: 0 0 14px;
+		color: #2e7d84;
+		font-size: 0.78rem;
+		font-weight: 700;
+		letter-spacing: 0;
+		text-transform: uppercase;
+	}
+
+	h1 {
+		margin: 0;
+		color: #111827;
+		font-size: clamp(2.5rem, 8vw, 5.8rem);
+		line-height: 0.98;
+		letter-spacing: 0;
+		text-wrap: balance;
+	}
+
+	.intro {
+		max-width: 680px;
+		margin: 28px 0 0;
+		color: #3f4d5a;
+		font-size: 1.12rem;
+		line-height: 1.8;
+	}
+
+	.next-sections {
+		display: grid;
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 16px;
+		margin-top: 48px;
+	}
+
+	article {
+		min-height: 220px;
+		padding: 28px;
+		border: 1px solid rgba(31, 41, 51, 0.12);
+		border-radius: 8px;
+		background: rgba(255, 255, 255, 0.58);
+	}
+
+	h2 {
+		margin: 0 0 14px;
+		color: #111827;
+		font-size: 1.4rem;
+		line-height: 1.2;
+	}
+
+	article p:last-child {
+		margin: 0;
+		color: #53616e;
+		line-height: 1.7;
+	}
+
+	@media (max-width: 760px) {
+		.site-shell {
+			width: min(100% - 28px, 1080px);
+			padding: 44px 0 36px;
+		}
+
+		.hero {
+			padding: 40px 0 24px;
+		}
+
+		.next-sections {
+			grid-template-columns: 1fr;
+			margin-top: 28px;
+		}
+
+		article {
+			min-height: 0;
+		}
+	}
+</style>
